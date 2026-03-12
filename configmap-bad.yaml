@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: non-existent-namespace   # ← namespace doesn't exist
+data:
+  key: value
